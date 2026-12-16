@@ -1,0 +1,22 @@
+Name: harbour-skrynja3b
+Summary: Skrynja 3B - ACP-klient til Vibe Code
+Version: 1.0.0
+Release: 1
+License: MIT
+Sources:
+  - '%{name}-%{version}.tar.gz'
+Description: |
+  Skrynja 3B er en Sailfish OS-applikation der forbinder til Mistral AI's
+  kodningsagent Vibe Code gennem Agent Client Protocol (ACP).
+  Appen giver en chat-brugerflade på Jolla Phone til at sende impulser
+  og modtage svar fra agenten.
+Requires:
+  - sailfishsilica-qt5
+PkgConfigBR:
+  - sailfishapp-qt5
+Builder: qmake
+Files:
+  - '/usr/bin/%{name}'
+  - '/usr/share/%{name}/qml/*'
+  - '/usr/share/applications/%{name}.desktop'
+  - '/usr/share/icons/hicolor/*/apps/%{name}.png'

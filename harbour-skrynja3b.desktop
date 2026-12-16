@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Skrynja 3B
+Exec=/usr/bin/harbour-skrynja3b
+Icon=harbour-skrynja3b
+X-Nemo-Application-Type=silica-qt5
